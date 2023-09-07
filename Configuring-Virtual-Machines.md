@@ -1,1 +1,11 @@
-ho
+In this class, we installed 3 different types of virtual machines. The first one we worked with was Windows VMWare. This was downloaded and installed on the VMWare workstation. The design of the virtual machine is similar to that of Windows on a host computer. However, we are able to distinguish between the two based on the descriptions of the systems. We can see differences in the device ID as well as the device name. 
+
+I have never worked with Windows VMware. I am interested in working with a virtual machine whose design is similar to the operating system I'm used to working with. It's important to learn how different virtual machines work so you have a vast knowledge of virtual machines. I've come to learn that virtual machines are very important in cybersecurity, so knowing how different machines work will be very useful in deciding which one is best for each task. 
+
+The next virtual machine installed was the VDI Virtual Machine. This machine was installed through Viewportal. It is also similar to the Windows design. More than a virtual machine it is a virtual desktop. You are able to perform actions within the virtual machine without affecting the actual computer while also getting the same benefits that you would get if you were using Windows on a host computer.
+
+I also haven't had the chance to work with VDI Virtual Machine. I am excited to see how similar or different it will be from Windows VMware. If they have noticeable differences it could change my choice of which one I’d use. A benefit to this virtual machine is it is more accessible than Windows VMWare. Some users have had a hard time installing Windows VMWare. I believe it's easier to access VDI because you can have remote access.
+
+Finally, the last machine downloaded and installed would be the Ubuntu Virtual Machine. It is also listed under our VMWare Workstation. It is one of Linux's many distros. Unlike Windows VMWare and VDI Virtual Machine, this virtual machine has a completely different unique desktop design and its own attributes. Ubuntu is a commonly chosen Linux distro for its ease of use, accessibility settings, and polished user experience. 
+
+I have used Ubuntu before for previous coding assignments. I have thoroughly enjoyed its design and have not had many problems with it. As of now, I would choose this virtual machine over others I've used. It is very beginner-friendly and very easy to download and install on any computer. I'm intrigued to see how we will use this virtual machine for future assignments.
