@@ -1,0 +1,3 @@
+In class, we downloaded and installed a CPU simulator into our Virtual Machine. Using the CPU simulator we learned how to create a new program. In that program, we created instructions for the CPU to execute. We learned how to move values to and from registers using the MOV command. Some other commands we learned were ADD and CMP.
+
+I really enjoyed this lab. I learned a lot about how the CPU works. I feel confident in my ability to create instructions for the CPU using the commands we learned in class. I plan on looking further into what the other commands do and creating more practice instructions. 
