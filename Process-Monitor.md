@@ -1,0 +1,3 @@
+We learned about processes on a computer. First, we learned how to view the processes in a virtual machine using Process Explorer. We learned more about threads and stacks and their part in processes. Stacks in computing architectures are regions of memory where data is added or removed in a last-in-first-out (LIFO) manner. We ran three different processes and checked their location.
+
+I really enjoyed this lab. We learned about processes and we got more practice with the virtual machine. I can identify the location and the process behind a program. I know which program allows me to see the processes of the computer. I also learned what a parent process which is just the main process.  
