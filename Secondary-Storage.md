@@ -1,18 +1,18 @@
-Storage Devices Overview  
+**Storage Devices Overview**  
 Photos, PDFs, movies, papers, and other forms of data are all stored on storage devices. Cloud storage services are provided by businesses like Amazon, Microsoft, Google, SugarSync, Inc., and Dropbox, and they might be limited or fee-based. These services include redundant hard disks on servers and data backup for drives holding stored information. In order to ensure that data is saved securely and effectively, businesses like Microsoft, Google, and Apple have made it simple to store or synchronize data to the cloud.
 
-Hard Drive Overview  
+**Hard Drive Overview**  
 With terabyte-sized capacity, hard drives are crucial data storage equipment. It is possible to place them within a computer casing or to connect them externally using USB, IEEE 1394, eSATA, or eSATAp connections. It is essential to comprehend technological difficulties, such as operating systems, BIOS/UEFI, and troubleshooting. The sizes of hard drives vary, with 5.25-inch and 3.5-inch drives for desktop computers, 2.5-inch drives for laptops and ultrabooks, and 1.8-inch drives for SSDs and ultrabooks. Storage can also be done in external enclosures.
 
-SSD Overview  
+**SSD Overview**  
 SSDs are storage devices that do away with the main cause of hard drive failure by using nonvolatile flash memory technology instead of hard drive technology. They are employed in many industries because they are low-heat producers, dependable, quiet, safe, durable, and quick. To boost performance, they employ wear leveling and writing amplification strategies. Single-level memory cells (SLC) and multi-level memory cells (MLC) are the two types of SSDs. Hybrid SSDs (SSHDs) provide reduced prices per byte and more storage space by combining mechanical and flash technology.
 
-Hard Drive Interfaces Overview  
+**Hard Drive Interfaces Overview**  
 Integrated drive electronics (IDE) and Small Computer System Interface (SCSI) are the two main interfaces that control the regulations that regulate communication with the drive in hard drive systems. While SCSI is more prevalent in network servers, IDE is more frequent in home and office computers. Beginning as parallel systems, IDE and SCSI both needed accurate timing for higher transfer speeds. However, they now have serial architectures, with Serial ATA (SATA) for ATA serial devices and Serial Attached SCSI (SAS) for SCSI serial devices. By enabling additional devices to connect to the same bus, configuration problems are decreased. M.2, which enables attaching modules of various sizes, notably for mobile devices and SSDs, is replacing SATA in laptops.
 
-Hard Drive Preparation Overview  
+**Hard Drive Preparation Overview**  
 A cluster is the smallest amount of space reserved for one file and is made up of a specific number of sectors.
 A sector is a wedge-shaped segment of one of the circular tracks on a hard drive or diskette that serves as a storage medium division. A cluster consists of four or more sectors. Each sector contains 512 bytes. One corresponding track on all surfaces of a hard drive is a cylinder. For example, cylinder 0 consists of all track 0s; all of the track 1s comprise cylinder 1, and so on. A track is a single circle on one platter. A cylinder is the same track on all platters. A single track on all the surfaces makes an individual cylinder.
 
-Fault Tolerance  
+**Fault Tolerance**  
 A system of two or more hard drives set up for speed, redundancy, or both is known as a drive array. Larger storage areas, improved performance, and fault tolerance are all made possible by RAID, or redundant array of separate disks. Software RAID can be set up using Windows or tools provided by the RAID adapter manufacturer, whereas hardware RAID can be set up through the BIOS. Both conventional mechanical hard drives and flash cache modules (FCMs) can be used to build RAID. Simple, spanned, and striped volumes are supported by Windows Vista Business and higher, while simple, striped, mirrored, and spanned volumes are supported by Windows 7/8/10 Professional and higher. Although RAID disks can frequently be hot-swapped, RAID rebuilds take a lot of time and I/O. RAID and the Windows Vista, 7, 8, and 10 operating systems are now supported by many motherboards, however, configuring is frequently necessary of the motherboard BIOS/UEFI for RAID.
