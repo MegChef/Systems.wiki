@@ -1,0 +1,10 @@
+**psinfo** - PsInfo is a command-line utility designed to collect essential details about either the local or a remote Windows NT/2000 system. It provides information on various aspects, such as the installation type, kernel build, registered organization and owner, processor count and type, physical memory capacity, system installation date, and, if applicable, the trial version's expiration date.  
+**pslist** - It allows you to list Windows processes and get information about running processes and their runtime characteristics, including CPU and memory usage, parent–child relationships, and thread information.  
+**pslist /?** - Running this tool will give you documentation for the program pslist.  
+**du /?** - This is used to get help with sysinternals tools. When you run "du /?" in the command prompt or terminal, it provides you with a list of available command-line options and a brief description of how to use the DU tool effectively.   
+**du -nobanner “c:\users\*”** - The switch for suppressing the display of the programmer's name on the banner is currently activated, and the 'du' command is being instructed to execute against the 'c:\users' directory.  
+**du “c:\Program Files\*”** - This tool generates text files containing the necessary information, allowing you to conveniently organize them within a designated folder. More precisely, it extracts details from the directory located at c:\Program Files.  
+**Hex2dec 0x** - This command converts hexadecimal to decimal.   
+**Hex2dec #** - This command converts decimal numbers to hexadecimal.   
+**PipeList** - Displays the named pipes on your system, including the number of maximum instances and active instances for each pipe.  
+**PsLoggedOn** - PsLoggedOn serves the specific purpose of retrieving and presenting data related to user sessions on either a local or a remote computer.
