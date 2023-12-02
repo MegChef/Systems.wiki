@@ -1,0 +1,11 @@
+1. What is Client-Server architecture?  
+A Client-Server architecture is a type of computing model. Through this model, there are two roles. The client and the server role. The client is any type of device that can connect to the server such as a laptop, computer, or smartphone. The server is a software application. The clients' job is to request resources and services from the server. The server's job is to listen for incoming requests. It then processes it and then returns the results to the client. They execute specific tasks, manage and store data, and perform computations.  
+
+2. Where does PHP and ASP code get executed? Can you access code from these programming languages from your web browser?  
+PHP and ASP are server-side scripting languages. Instead of this code being executed on a client's device they are executed on the server side. It is not possible to access this code. Having access to this code could jeopardize the security of the code and private information. The only people who should have access to this code are the developers and administrators. They usually access this information through file systems on the server.  
+
+3.  Where does JavaScript code get executed? Can you access code from this programming language from your web browser?  
+JavaScript is a client-side scripting language. Client users can use this code in a web browser. When a webpage is requested that includes JavaScript the server sends files to the users' browser. The browser then executes the script on the user's machine. Users can typically access the code through browser developer tools.  
+
+4. What is client-side storage? What is the difference between cookies and IndexedDB?  
+Client-side storage is the storage of data on the client on the client side rather than the server side. Because the data is stored locally the client can access the data even when away from the browser. Cookies are small pieces of data stored on the users' browsers. They are used for user authentication, session management, and tracking user preferences. IndexedDB is used to store large amounts of data on the client side. Web applications can then create, read, update, and delete data. They are more flexible and powerful than cookies. They are also not sent with every HTTP request which reduces the impact on network performance.
